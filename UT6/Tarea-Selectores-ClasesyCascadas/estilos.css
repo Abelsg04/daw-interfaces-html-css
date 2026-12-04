@@ -1,0 +1,141 @@
+/* PRÁCTICA 2 · SELECTORES, CLASES Y CASCADA
+   Este archivo funciona, pero contiene decisiones que debes analizar y mejorar. */
+
+body {
+  margin: 0;
+  color: #243447;
+  background: #f4f7f9;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.cabecera {
+  padding: 1.5rem 2rem;
+  color: white;
+  background: #173b50;
+}
+
+.marca {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+a {
+  color: #0b6e99;
+}
+
+.menu a {
+  margin-right: 1.25rem;
+  color: #d9edf7;
+  text-decoration: none;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  color: #0b6e99;
+}
+
+.etiqueta {
+  font-weight: bold;
+  color: #0b6e99;
+}
+
+.panel {
+  margin: 2rem 0;
+}
+
+.tarjeta {
+  margin: 1rem 0;
+  padding: 1.25rem;
+  background: white;
+  border: 2px solid #c9d8e2;
+  border-radius: .75rem;
+}
+
+/* Conflicto intencionado 1 */
+p {
+  color: navy;
+}
+
+.mensaje p {
+  color: green;
+}
+
+#aviso-importante p {
+  color: darkred;
+}
+
+.mensaje p {
+  color: purple;
+}
+
+/* Conflicto intencionado 2: selector más complejo de lo necesario */
+main .panel .tarjeta h3 {
+  color: #173b50;
+}
+
+.boton {
+  display: inline-block;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .45rem;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton-principal {
+  color: white;
+  background: #0b6e99;
+}
+
+.boton-secundario {
+  color: #243447;
+  background: #dfe7ec;
+}
+
+.lista-tareas li {
+  padding: .55rem;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .7rem;
+  border: 2px solid #a9bbc6;
+  border-radius: .35rem;
+}
+
+form .boton {
+  margin-top: 1rem;
+}
+
+footer {
+  padding: 1.5rem 2rem;
+  background: #173b50;
+  text-align: center;
+}
+
+footer p {
+  color: #d9edf7;
+}
+
+/* TODO 1: añade :hover y :focus-visible a los enlaces del menú. */
+/* TODO 2: crea estilos diferentes para .mensaje-correcto y .mensaje-error. */
+/* TODO 3: utiliza :nth-child(even) en la lista de tareas. */
+/* TODO 4: selecciona el input de tipo email mediante un selector de atributo. */
+/* TODO 5: añade foco visible a input, textarea y botones. */

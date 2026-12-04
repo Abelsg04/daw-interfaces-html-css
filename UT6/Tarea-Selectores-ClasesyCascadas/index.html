@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel del curso</title>
+  <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <p class="marca">Aula Web</p>
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="#avisos">Avisos</a>
+      <a href="#tareas">Tareas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="presentacion">
+      <p class="etiqueta">DIW · UT6</p>
+      <h1>Panel del curso</h1>
+      <p class="introduccion">Revisa qué reglas CSS se aplican, localiza los conflictos y mejora los selectores.</p>
+    </section>
+
+    <section id="avisos" class="panel">
+      <h2>Avisos</h2>
+
+      <article class="tarjeta mensaje" id="aviso-importante">
+        <h3>Entrega próxima</h3>
+        <p>Recuerda subir la actividad antes del viernes.</p>
+        <a class="boton boton-principal" href="#tareas">Ver tarea</a>
+      </article>
+
+      <article class="tarjeta mensaje mensaje-correcto">
+        <h3>Trabajo guardado</h3>
+        <p>La última versión se ha guardado correctamente.</p>
+      </article>
+
+      <article class="tarjeta mensaje mensaje-error">
+        <h3>Falta un archivo</h3>
+        <p>La carpeta entregada no contiene la hoja de estilos.</p>
+      </article>
+    </section>
+
+    <section id="tareas" class="panel">
+      <h2>Tareas pendientes</h2>
+      <ul class="lista-tareas">
+        <li>Completar los selectores</li>
+        <li>Comprobar la cascada</li>
+        <li>Revisar el foco visible</li>
+        <li>Validar la hoja CSS</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="panel">
+      <h2>Contacto</h2>
+      <form>
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <label for="consulta">Consulta</label>
+        <textarea id="consulta" name="consulta" rows="4"></textarea>
+
+        <button class="boton boton-principal" type="submit">Enviar consulta</button>
+        <button class="boton boton-secundario" type="reset">Borrar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>DIW · 2.º DAW · Curso 2026–2027</p>
+  </footer>
+</body>
+</html>
